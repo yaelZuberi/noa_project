@@ -1,0 +1,116 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="WebApplication2.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style>
+        footer {
+    background-color: floralwhite;
+    color: black;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: auto;
+    }   
+        header.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 15px 30px;
+    border: 2px solid #f5cadd;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin: 20px auto;
+    width: 90%;
+    backdrop-filter: blur(4px);
+    position: relative;
+}
+        .spacer {
+    width: 120px;
+    flex-shrink: 0;
+}
+
+.logo img {
+    height: 100px;
+    width: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease;
+}
+
+    .logo img:hover {
+        transform: scale(1.05);
+    }
+
+.menu {
+    display: flex;
+    gap: 25px;
+    justify-content: flex-end;
+}
+
+    .menu a {
+        text-decoration: none;
+        color: #222;
+        font-weight: 600;
+        font-size: 17px;
+        transition: 0.3s;
+    }
+
+        .menu a:hover {
+            color: #e37ca3;
+        }
+
+#clock {
+    font-size: 32px;
+    color: #6b4f3f;
+    background-color: #fffaf0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+    </style>
+</head>
+<body>
+    <nav>
+         <header class="top-nav">
+     <div id="clock">00:00:00</div>
+     <div class="spacer"></div>
+     <div class="logo">
+         <a href="דף הבית.aspx"><img src="images/לוגו.JPG" alt="לוגו"></a>
+     </div>
+    <nav class="menu">
+     <a href="logout.aspx">להתנתקות</a>
+    <a href="login.aspx">להרשמה</a>
+    <a href="דף הבית.aspx">דף הבית</a>
+    <a href="סקר.aspx">סקר</a>
+    <a href="אודות.aspx">אודות</a>
+    <a href="גלריה.aspx">גלריה</a>
+    <a href="טופס רישום.aspx">טופס הרשמה</a>
+    <a href="מחירון.aspx">מחירון</a>
+    </nav>
+     </header>
+        </nav>
+ 
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+    <footer>
+        © 2026 yael weiss. כל הזכויות שמורות
+    </footer>
+    <script>
+    // שעון
+    function updateClock() {
+        const now = new Date();
+        const h = String(now.getHours()).padStart(2, '0');
+        const m = String(now.getMinutes()).padStart(2, '0');
+        const s = String(now.getSeconds()).padStart(2, '0');
+        document.getElementById('clock').textContent = `${h}:${m}:${s}`;
+    }
+    setInterval(updateClock, 1000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,648 @@
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\WebApplication2.dll.config
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\WebApplication2.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\WebApplication2.pdb
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\csc.exe
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\csc.exe.config
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\csc.rsp
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\csi.exe
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\csi.exe.config
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\csi.rsp
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.AppContext.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Console.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.IO.Compression.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Net.Http.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Net.Sockets.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.ValueTuple.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Xml.XPath.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\vbc.exe
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\vbc.exe.config
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\vbc.rsp
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\VBCSCompiler.exe
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Antlr3.Runtime.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Newtonsoft.Json.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\System.Web.Optimization.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\WebGrease.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\System.Web.Optimization.xml
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Newtonsoft.Json.xml
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Antlr3.Runtime.pdb
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\obj\Debug\WebApplication2.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\obj\Debug\WebApplication2.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\obj\Debug\WebAppli.0DB3FC1A.Up2Date
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\obj\Debug\WebApplication2.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\WebApplication2\WebApplication2\obj\Debug\WebApplication2.pdb
+D:\אפרת\html\פרוייקט\WebApplication2\bin\WebApplication2.dll.config
+D:\אפרת\html\פרוייקט\WebApplication2\bin\WebApplication2.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\WebApplication2.pdb
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csc.exe
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csc.exe.config
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csc.rsp
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csi.exe
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csi.exe.config
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csi.rsp
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Managed.Core.targets
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.AppContext.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Collections.Immutable.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Console.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Globalization.Calendars.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.Compression.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.FileSystem.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Net.Http.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Net.Sockets.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Reflection.Metadata.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.ValueTuple.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XmlDocument.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XPath.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\vbc.exe
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\vbc.exe.config
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\vbc.rsp
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\VBCSCompiler.exe
+D:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\VBCSCompiler.exe.config
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Antlr3.Runtime.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.ScriptManager.MSAjax.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.ScriptManager.WebForms.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.Web.Infrastructure.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Newtonsoft.Json.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\System.Web.Optimization.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\WebGrease.dll
+D:\אפרת\html\פרוייקט\WebApplication2\bin\System.Web.Optimization.xml
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Newtonsoft.Json.xml
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Antlr3.Runtime.pdb
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.xml
+D:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.csproj.AssemblyReference.cache
+D:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.csproj.CoreCompileInputs.cache
+D:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebAppli.0DB3FC1A.Up2Date
+D:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.dll
+D:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.pdb
+E:\אפרת\html\פרוייקט\WebApplication2\bin\WebApplication2.dll.config
+E:\אפרת\html\פרוייקט\WebApplication2\bin\WebApplication2.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\WebApplication2.pdb
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csc.exe
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csc.exe.config
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csc.rsp
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csi.exe
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csi.exe.config
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csi.rsp
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Managed.Core.targets
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.AppContext.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Collections.Immutable.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Console.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Globalization.Calendars.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.Compression.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.FileSystem.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Net.Http.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Net.Sockets.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Reflection.Metadata.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.ValueTuple.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XmlDocument.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XPath.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\vbc.exe
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\vbc.exe.config
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\vbc.rsp
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\VBCSCompiler.exe
+E:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\VBCSCompiler.exe.config
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Antlr3.Runtime.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.ScriptManager.MSAjax.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.ScriptManager.WebForms.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.Web.Infrastructure.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Newtonsoft.Json.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\System.Web.Optimization.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\WebGrease.dll
+E:\אפרת\html\פרוייקט\WebApplication2\bin\System.Web.Optimization.xml
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Newtonsoft.Json.xml
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Antlr3.Runtime.pdb
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.xml
+E:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.csproj.AssemblyReference.cache
+E:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.csproj.CoreCompileInputs.cache
+E:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.dll
+E:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.pdb
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\WebApplication2.dll.config
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\WebApplication2.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\WebApplication2.pdb
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\csc.exe
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\csc.exe.config
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\csc.rsp
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\csi.exe
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\csi.exe.config
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\csi.rsp
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.AppContext.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Console.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.Compression.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Net.Http.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Net.Sockets.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.ValueTuple.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XPath.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\vbc.exe
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\vbc.exe.config
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\vbc.rsp
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\VBCSCompiler.exe
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Antlr3.Runtime.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Newtonsoft.Json.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\System.Web.Optimization.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\WebGrease.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\System.Web.Optimization.xml
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Newtonsoft.Json.xml
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Antlr3.Runtime.pdb
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\obj\Debug\WebAppli.0DB3FC1A.Up2Date
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.dll
+C:\Users\PC\Desktop\מחשב ישן\Desktop\אפרת\מחשבים\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.pdb
+E:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebAppli.0DB3FC1A.Up2Date
+F:\אפרת\html\פרוייקט\WebApplication2\bin\WebApplication2.dll.config
+F:\אפרת\html\פרוייקט\WebApplication2\bin\WebApplication2.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\WebApplication2.pdb
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csc.exe
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csc.exe.config
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csc.rsp
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csi.exe
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csi.exe.config
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\csi.rsp
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Managed.Core.targets
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\Microsoft.Win32.Primitives.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.AppContext.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Collections.Immutable.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Console.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Diagnostics.StackTrace.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Globalization.Calendars.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.Compression.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.Compression.ZipFile.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.FileSystem.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.IO.FileSystem.Primitives.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Net.Http.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Net.Sockets.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Reflection.Metadata.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Encoding.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Primitives.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Text.Encoding.CodePages.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Threading.Tasks.Extensions.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.ValueTuple.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.ReaderWriter.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XmlDocument.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XPath.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\System.Xml.XPath.XDocument.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\vbc.exe
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\vbc.exe.config
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\vbc.rsp
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\VBCSCompiler.exe
+F:\אפרת\html\פרוייקט\WebApplication2\bin\roslyn\VBCSCompiler.exe.config
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Antlr3.Runtime.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.ScriptManager.MSAjax.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.ScriptManager.WebForms.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.Web.Infrastructure.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Newtonsoft.Json.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\System.Web.Optimization.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\WebGrease.dll
+F:\אפרת\html\פרוייקט\WebApplication2\bin\System.Web.Optimization.xml
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Newtonsoft.Json.xml
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Antlr3.Runtime.pdb
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.xml
+F:\אפרת\html\פרוייקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.csproj.AssemblyReference.cache
+F:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.csproj.CoreCompileInputs.cache
+F:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.csproj.CopyComplete
+F:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.dll
+F:\אפרת\html\פרוייקט\WebApplication2\obj\Debug\WebApplication2.pdb
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\WebApplication2.dll.config
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\WebApplication2.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\WebApplication2.pdb
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csc.exe
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csc.exe.config
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csc.rsp
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csi.exe
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csi.exe.config
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csi.rsp
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CSharp.Core.targets
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.Managed.Core.targets
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.VisualBasic.Core.targets
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.Win32.Primitives.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.AppContext.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Collections.Immutable.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Console.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Diagnostics.StackTrace.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Globalization.Calendars.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.Compression.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.Compression.ZipFile.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.FileSystem.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.FileSystem.Primitives.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Net.Http.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Net.Sockets.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Reflection.Metadata.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Encoding.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Primitives.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Text.Encoding.CodePages.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Threading.Tasks.Extensions.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.ValueTuple.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.ReaderWriter.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.XmlDocument.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.XPath.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.XPath.XDocument.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\vbc.exe
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\vbc.exe.config
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\vbc.rsp
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\VBCSCompiler.exe
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\VBCSCompiler.exe.config
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Antlr3.Runtime.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.ScriptManager.MSAjax.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.ScriptManager.WebForms.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.Web.Infrastructure.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Newtonsoft.Json.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\System.Web.Optimization.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\WebGrease.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\System.Web.Optimization.xml
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Newtonsoft.Json.xml
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Antlr3.Runtime.pdb
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.xml
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.csproj.AssemblyReference.cache
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.csproj.CoreCompileInputs.cache
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.csproj.CopyComplete
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.dll
+Z:\HTML\י3\הגשה ג' שבט\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.pdb
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\WebApplication2.dll.config
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\WebApplication2.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\WebApplication2.pdb
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csc.exe
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csc.exe.config
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csc.rsp
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csi.exe
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csi.exe.config
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csi.rsp
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CSharp.Core.targets
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.Managed.Core.targets
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.VisualBasic.Core.targets
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.Win32.Primitives.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.AppContext.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Collections.Immutable.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Console.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Diagnostics.StackTrace.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Globalization.Calendars.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.Compression.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.Compression.ZipFile.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.FileSystem.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.FileSystem.Primitives.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Net.Http.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Net.Sockets.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Reflection.Metadata.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Encoding.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Primitives.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Text.Encoding.CodePages.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Threading.Tasks.Extensions.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.ValueTuple.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.ReaderWriter.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.XmlDocument.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.XPath.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.XPath.XDocument.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\vbc.exe
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\vbc.exe.config
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\vbc.rsp
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\VBCSCompiler.exe
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\VBCSCompiler.exe.config
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Antlr3.Runtime.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.ScriptManager.MSAjax.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.ScriptManager.WebForms.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.Web.Infrastructure.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Newtonsoft.Json.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\System.Web.Optimization.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\WebGrease.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\System.Web.Optimization.xml
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Newtonsoft.Json.xml
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Antlr3.Runtime.pdb
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.xml
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.csproj.AssemblyReference.cache
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.csproj.CoreCompileInputs.cache
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.csproj.CopyComplete
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.dll
+Z:\HTML\י3\HTML\י3\אפרת חלפון\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.pdb
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.csproj.AssemblyReference.cache
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.csproj.CoreCompileInputs.cache
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.pdb
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\WebApplication2.dll.config
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\WebApplication2.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\WebApplication2.pdb
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csc.exe
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csc.exe.config
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csc.rsp
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csi.exe
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csi.exe.config
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\csi.rsp
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.CSharp.Core.targets
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.Managed.Core.targets
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.VisualBasic.Core.targets
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\Microsoft.Win32.Primitives.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.AppContext.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Collections.Immutable.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Console.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Diagnostics.StackTrace.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Globalization.Calendars.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.Compression.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.Compression.ZipFile.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.FileSystem.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.IO.FileSystem.Primitives.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Net.Http.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Net.Sockets.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Reflection.Metadata.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Encoding.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.Primitives.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Text.Encoding.CodePages.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Threading.Tasks.Extensions.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.ValueTuple.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.ReaderWriter.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.XmlDocument.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.XPath.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\System.Xml.XPath.XDocument.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\vbc.exe
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\vbc.exe.config
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\vbc.rsp
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\VBCSCompiler.exe
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\roslyn\VBCSCompiler.exe.config
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Antlr3.Runtime.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.ScriptManager.MSAjax.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.ScriptManager.WebForms.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.Web.Infrastructure.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Newtonsoft.Json.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\System.Web.Optimization.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\WebGrease.dll
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\System.Web.Optimization.xml
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Newtonsoft.Json.xml
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Antlr3.Runtime.pdb
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.xml
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+Z:\HTML\הגשה סופית סיון\יום שלישי\אפרת חלפון פרויקט\WebApplication2\obj\Debug\WebApplication2.csproj.CopyComplete
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\WebApplication2.dll.config
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\WebApplication2.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\WebApplication2.pdb
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\csc.exe
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\csc.exe.config
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\csc.rsp
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\csi.exe
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\csi.exe.config
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\csi.rsp
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.AppContext.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Console.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.IO.Compression.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Net.Http.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Net.Sockets.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.ValueTuple.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Xml.XPath.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\vbc.exe
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\vbc.exe.config
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\vbc.rsp
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\VBCSCompiler.exe
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Antlr3.Runtime.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Newtonsoft.Json.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\System.Web.Optimization.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\WebGrease.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\System.Web.Optimization.xml
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Newtonsoft.Json.xml
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Antlr3.Runtime.pdb
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\obj\Debug\WebApplication2.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\obj\Debug\WebApplication2.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\obj\Debug\WebAppli.0DB3FC1A.Up2Date
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\obj\Debug\WebApplication2.dll
+C:\Users\user\Desktop\פרוייקט חלון - עותק\WebApplication2\obj\Debug\WebApplication2.pdb
